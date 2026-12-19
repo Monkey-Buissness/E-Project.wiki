@@ -1,0 +1,2 @@
+**Welcome to the E-Project wiki!**
+_You are officially invited to step into the world of timekeeping with Alberto Clocks. Whether you love classic mechanical watches, rugged sports designs, or modern smartwatches, this showcase brings together style, technology, and craftsmanship in one place. Come explore our live website demo, compare top watch models, and see how modern timepieces are built._
